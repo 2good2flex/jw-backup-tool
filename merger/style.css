@@ -1,0 +1,193 @@
+    :root {
+      --bg: #0b1020;
+      --card: #121a33;
+      --ink: #e9edf7;
+      --muted: #a6b0cf;
+      --acc: #7aa2ff;
+      --ok: #35d07f;
+      --warn: #ffcc66;
+      --bad: #ff6b6b;
+    }
+
+    html,
+    body {
+      height: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #0b1020 0%, #0b0f1a 60%, #0b0f1a 100%);
+      color: var(--ink);
+    }
+
+    .wrap {
+      max-width: 1000px;
+      margin: 24px auto 64px;
+      padding: 0 16px;
+    }
+
+    header {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: radial-gradient(120% 120% at 0% 0%, #3a6bff, #7aa2ff 40%, transparent 40%), radial-gradient(120% 120% at 100% 100%, #35d07f, #58f1c7 30%, transparent 30%);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, .35), inset 0 0 0 1px rgba(255, 255, 255, .08);
+    }
+
+    h1 {
+      font-size: clamp(22px, 3.5vw, 32px);
+      margin: 0;
+    }
+
+    p.lead {
+      color: var(--muted);
+      margin: 4px 0 0;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, .06);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    @media(min-width: 900px) {
+      .grid {
+        grid-template-columns: 1.2fr .8fr;
+      }
+    }
+
+    .drop {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 2px dashed rgba(255, 255, 255, .15);
+      border-radius: 14px;
+      padding: 22px;
+      text-align: center;
+      transition: .2s border-color, .2s background;
+    }
+
+    .drop.dragover {
+      border-color: var(--acc);
+      background: rgba(122, 162, 255, .08);
+    }
+
+    .drop input {
+      display: none;
+    }
+
+    .btn {
+      appearance: none;
+      background: linear-gradient(180deg, #3a6bff, #2a54d4);
+      border: none;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 8px 16px rgba(58, 107, 255, .35);
+    }
+
+    .btn.secondary {
+      background: linear-gradient(180deg, #29304d, #1b223a);
+      box-shadow: none;
+    }
+
+    .btn:disabled {
+      opacity: .6;
+      cursor: not-allowed;
+    }
+
+    .files {
+      max-height: 210px;
+      overflow: auto;
+      margin-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .files .row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .pill {
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, .08);
+    }
+
+    .log {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      white-space: pre-wrap;
+      background: #0c1328;
+      border-radius: 12px;
+      padding: 12px;
+      max-height: 400px;
+      overflow: auto;
+      border: 1px solid rgba(255, 255, 255, .06);
+    }
+
+    .kvs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .kvs .kv {
+      background: #0c1328;
+      border: 1px solid rgba(255, 255, 255, .06);
+      border-radius: 12px;
+      padding: 10px;
+    }
+
+    .muted {
+      color: var(--muted)
+    }
+
+    footer {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 20px
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 10px;
+      background: #172041;
+      color: #cfe0ff;
+      font-size: 12px;
+      margin-left: 8px
+    }
+
+    .success {
+      color: var(--ok)
+    }
+
+    .warn {
+      color: var(--warn)
+    }
+
+    .error {
+      color: var(--bad)
+    }

@@ -1,0 +1,145 @@
+    :root {
+      --bg-light: #ffffff;
+      --text-light: #222;
+      --card-light: #f9f9f9;
+      --border-light: #ddd;
+
+      --bg-dark: #0b1020;
+      --text-dark: #e9edf7;
+      --card-dark: #121a33;
+      --border-dark: #333;
+
+      --accent: #3a6bff;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, Segoe UI, Roboto, Helvetica, Arial;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.3s, color 0.3s;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    header p {
+      margin: 4px 0 0;
+      font-size: 0.95rem;
+      color: var(--text);
+      opacity: 0.8;
+    }
+
+    nav {
+      margin-top: 12px;
+    }
+
+    nav a {
+      color: var(--accent);
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    section h2 {
+      margin-bottom: 8px;
+      font-size: 1.4rem;
+    }
+
+    section p {
+      margin: 0 0 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 16px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #2a54d4;
+    }
+
+    form {
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    input,
+    textarea {
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+    }
+
+    button {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      background: var(--accent);
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #2a54d4;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      opacity: 0.8;
+      bottom: 0px;
+      display: block;
+    }
+
+    .toggle {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      cursor: pointer;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 0.9rem;
+    }
